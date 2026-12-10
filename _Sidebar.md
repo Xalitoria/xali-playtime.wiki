@@ -1,24 +1,13 @@
-### Getting Started
+**XaliPlaytime**
 
-- [Home](Home)
-- [Installation](Installation)
-- [Configuration](Configuration)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-playtime/).
 
-### Features & Guides
-
-- [Leaderboards and Periods](Leaderboards-and-Periods)
-- [Network and Plan](Network-and-Plan)
-- [Commands and Permissions](Commands-and-Permissions)
-- [Placeholders](Placeholders)
-
-### Developers & Support
-
-- [Public API](Public-API)
-- [Troubleshooting](Troubleshooting)
-
-### Links
-
-- [Repository](https://github.com/Xalitoria/xali-playtime)
-- [README](https://github.com/Xalitoria/xali-playtime/blob/main/README.md)
-- [Releases](https://github.com/Xalitoria/xali-playtime/releases)
-- [Issues](https://github.com/Xalitoria/xali-playtime/issues)
+- [Overview](https://wiki.xalitoria.com/xali-playtime/)
+- [Installation](https://wiki.xalitoria.com/xali-playtime/installation/)
+- [Configuration](https://wiki.xalitoria.com/xali-playtime/configuration/)
+- [Leaderboards and Periods](https://wiki.xalitoria.com/xali-playtime/leaderboards-and-periods/)
+- [Network and Plan](https://wiki.xalitoria.com/xali-playtime/network-and-plan/)
+- [Commands and Permissions](https://wiki.xalitoria.com/xali-playtime/commands-and-permissions/)
+- [Placeholders](https://wiki.xalitoria.com/xali-playtime/placeholders/)
+- [Public API](https://wiki.xalitoria.com/xali-playtime/public-api/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-playtime/troubleshooting/)
